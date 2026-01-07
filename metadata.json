@@ -1,0 +1,5 @@
+{
+  "name": "BARKO REVISION",
+  "description": "A focused PDF-based revision assistant that extracts questions and marking schemes to help you study with precision. Grade your answers against the source document and retry until you master the content.",
+  "requestFramePermissions": []
+}
